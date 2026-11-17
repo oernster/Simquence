@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's New in Simquence: Release History</title>
+<meta name="description" content="Simquence's release history: the rename from LatencyLab, models that would run wrongly refused, help text that waits for you, an update check that respects you and the first installable desktop release.">
+<meta name="author" content="Oliver Ernster">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#181818">
+<link rel="canonical" href="https://simquence.com/whats-new.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Simquence">
+<meta property="og:title" content="What's New in Simquence: Release History">
+<meta property="og:description" content="Simquence's release history: the rename from LatencyLab, models that would run wrongly refused, help text that waits for you, an update check that respects you and the first installable desktop release.">
+<meta property="og:url" content="https://simquence.com/whats-new.html">
+<meta property="og:image" content="https://simquence.com/assets/simquence-ui.png">
+<meta property="og:image:alt" content="The Simquence UI showing a makespan distribution, critical-path frequencies and percentiles">
+<meta property="og:image:width" content="1392">
+<meta property="og:image:height" content="743">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What's New in Simquence: Release History">
+<meta name="twitter:description" content="Simquence's release history: the rename from LatencyLab, models that would run wrongly refused, help text that waits for you, an update check that respects you and the first installable desktop release.">
+<meta name="twitter:image" content="https://simquence.com/assets/simquence-ui.png">
+<meta name="twitter:image:alt" content="The Simquence UI showing a makespan distribution, critical-path frequencies and percentiles">
+<link rel="icon" type="image/png" href="assets/simquence.png">
+<link rel="apple-touch-icon" href="assets/simquence.png">
+<link rel="stylesheet" href="styles.css?v=11e29e6d0e">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://simquence.com/"}, {"@type": "ListItem", "position": 2, "name": "What's New in Simquence: Release History", "item": "https://simquence.com/whats-new.html"}]}</script>
+<script>window.goatcounter = {path: function (p) { return location.host + p }}</script>
+<script data-goatcounter="https://oernster.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="./">
+      <img src="assets/simquence.png" width="256" height="256" alt="Simquence icon">Simquence</a>
+    <nav class="nav-links">
+      <a href="why.html">Why</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="download.html">Download</a>
+      <a href="https://github.com/oernster/Simquence">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="whats-new">
+    <div class="container">
+      <div class="eyebrow">Changelog</div>
+      <h1 class="section-title">What's new</h1>
+      <p class="section-sub">Recent releases have focused on the name and on the small things that get in the
+        way of reading. LatencyLab became Simquence, with a clearer toolbar, a keyboard that reaches
+        every dialog and a setup that offers to remove the old install. The releases before it refused
+        models that would have run wrongly, opened help windows ready to close and kept help text still
+        until you were ready for it. The first desktop release made LatencyLab something you install,
+        with examples to run, a Model Composer of its own and a Guide.</p>
+
+      <div class="changelog">
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v<!--VERSION-->4.0.0<!--/VERSION--></span>
+          <h3>LatencyLab is now Simquence</h3>
+          <ul>
+            <li>A new name and a new icon on every platform, with the repository and the site moved to github.com/oernster/Simquence and simquence.com. A model that ran under LatencyLab gives the same answer under Simquence</li>
+            <li>The install folder, the macOS bundle identifier, the Flatpak ID, the Python packages, the command-line script and the environment variables all carry the new name; anything that referred to the old names needs the new ones</li>
+            <li>On Windows, LatencyLab's own update check offers this release. Setup then lists exactly what of the old install it would remove and removes it only if you agree. On macOS and Linux remove the old copy yourself</li>
+            <li>The toolbar wears proper pictures instead of emoji, so it looks the same on every machine; the Guide opens with a tour of it</li>
+            <li>Compose opens a new model and Edit opens the loaded one, each named in the composer's title. After using Edit, Compose no longer reopens the loaded model</li>
+            <li>Left and Right step through every dialog as Tab and Shift+Tab do, in the application and in setup. Repair now honours Launch when finished</li>
+            <li>The website says each thing once, in about two thirds of the words. The donate button goes to Simquence's own page</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.3.2</span>
+          <h3>Help text keeps its opening pause</h3>
+          <ul>
+            <li>Help and licence text holds still for five seconds when it opens, even if you tab into it during the pause. Once it is moving, scrolling, clicking or tabbing into it still takes over at once</li>
+            <li>Text under another window waits exactly where it was and carries on from there once that window closes</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.3.1</span>
+          <h3>Help windows open ready to close</h3>
+          <ul>
+            <li>About, the Guide, How to Read and both licences open with OK selected instead of the text itself</li>
+            <li>Clicking into the run summary, the critical path or help text no longer draws a green outline round it. Text that fits its box is skipped by Tab</li>
+            <li>About opens tall enough to show all of its text. The installer's licence opens on Close and reads itself slowly down the page</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.3.0</span>
+          <h3>Models that would have run wrongly are refused</h3>
+          <ul>
+            <li>A model is now refused on load, saying what is wrong, when it carries a NaN or infinite duration, a normal distribution with a negative mean, a lognormal whose median would be infinite, a delay on version 1 wiring (once silently ignored), a name containing &gt;, a fractional schema version or a key written twice</li>
+            <li>The command line prints one line naming the file and the problem, then exits with status 2, instead of a Python traceback</li>
+            <li>The makespan histogram uses at most 200 bars, so one very long tail can no longer run the app out of memory. The percentile markers sit over the right bars again</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.2.0</span>
+          <h3>A donate button and a tidier website</h3>
+          <ul>
+            <li>A donate button sits left of the light and dark toggle. It hands the page to your browser, so the update check stays the app's only outbound request; the app stays free with nothing held back</li>
+            <li>A commercial licence for my own code is now offered alongside the open-source licences</li>
+            <li>Each page links its stylesheet by a hash of its content, so a browser never pairs a fresh page with a stale stylesheet. Links that led straight back to the site are gone</li>
+            <li>Closing the window while an update check was waiting can no longer raise an error on a background thread</li>
+            <li>For anyone building from source: development, testing and decision documents sit beside the README; the Windows build asks for Nuitka 4.2.1 or newer</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.1.0</span>
+          <h3>An update check that respects you</h3>
+          <ul>
+            <li>Shortly after launch and once a day while it runs, the app asks GitHub anonymously whether a newer release is out and offers Download, Skip This Version or Later</li>
+            <li>A skipped version never prompts again, a check that cannot reach GitHub stays silent and only formally published releases count</li>
+            <li>Help &gt; Check for Updates runs the same check on demand and reports every outcome. Your models and results still never leave your machine</li>
+            <li>The Flatpak now has network access for the check; an existing install keeps its old permissions until it is reinstalled</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.0.3</span>
+          <h3>A documentation pass</h3>
+          <ul>
+            <li>No behaviour changed: the documentation was read against the source and corrected where it had drifted</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.0.1</span>
+          <h3>The toolbar mark is where the keyboard expects it</h3>
+          <ul>
+            <li>The mark in the middle of the toolbar, which opens the distributions panel, was the last control the keyboard reached. The bar now states its own left-to-right order; a test measures the ring against where the controls are drawn</li>
+          </ul>
+        </div>
+
+        <div class="panel cl-entry">
+          <span class="dl-version">v3.0.0</span>
+          <h3>The desktop application ships</h3>
+          <ul>
+            <li>A Windows installer, a Linux Flatpak and a macOS disk image. Each build starts its bundle before it finishes, so one that cannot start fails the build</li>
+            <li>An Examples menu holds every shipped model. The new Checkout model shows a 150 ms debounce owning the critical path in most runs</li>
+            <li>The Model Composer is a window of its own: the model's parts listed on the left, the one you pick on the right. It can now edit the loaded model as well as write a new one</li>
+            <li>Cancel now stops the simulation at the next run boundary and reports how many runs completed, rather than percentiles over a truncated set</li>
+            <li>One explicit keyboard ring reaches everything, the Model Composer included. A disabled control wears a red ring with a tooltip saying what would make it usable</li>
+            <li>A Guide to working the application, separate from How to Read. Long text reads itself and stops when you touch it</li>
+            <li>Only one copy runs at a time and the pinned taskbar icon finds the running window; Open and Export start in your Downloads folder</li>
+            <li>Light and dark themes come from one description, with a banana yellow accent and royal blue controls. Scrolling past a control no longer changes its value</li>
+            <li>One VERSION file for the whole project, packaging that declares the licence it actually ships and a website for the project</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="cta">
+        <a class="btn btn-ghost" href="https://github.com/oernster/Simquence/releases">View all releases on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <strong>Simquence</strong>: design-time latency exploration for event-driven systems<br>
+      (c) Oliver Ernster · Local-first · GPL-3.0 + LGPL-3.0 · v<!--VERSION-->4.0.0<!--/VERSION-->
+    </div>
+    <div class="footer-links">
+      <a href="./">Home</a>
+      <a href="why.html">Why</a>
+      <a href="whats-new.html">What's New</a>
+      <a href="download.html">Download</a>
+      <a href="https://github.com/oernster/Simquence/releases">Releases</a>
+      <a href="https://github.com/oernster/Simquence">GitHub</a>
+      <a href="https://ernster.dev/">More of my work</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
