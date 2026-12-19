@@ -74,7 +74,12 @@ CREDITS: tuple[Credit, ...] = (
     ),
     Credit("black and flake8", "MIT", "formatting and linting", ("black", "flake8")),
     Credit("Pillow", "HPND", "generating the icon set", ("pillow",)),
-    Credit("Nuitka", "Apache-2.0", "the Windows build", ("nuitka",)),
+    Credit(
+        "Nuitka",
+        "AGPL-3.0 with the Runtime Library Exception",
+        "the Windows build",
+        ("nuitka",),
+    ),
     Credit(
         "PyInstaller",
         "GPL-2.0-or-later with an exception",
