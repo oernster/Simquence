@@ -24,6 +24,7 @@ import stamp_version
 from build_utils import (
     PROJECT_ROOT,
     VERSION_FILE,
+    nuitka_invocation,
     pe_version,
     read_version,
     remove_tree,
@@ -105,9 +106,7 @@ def _nuitka_command(version: str) -> list[str]:
     numeric_version = pe_version(version)
 
     command = [
-        "python",
-        "-m",
-        "nuitka",
+        *nuitka_invocation(),
         "--standalone",
         "--assume-yes-for-downloads",
         "--enable-plugin=pyside6",

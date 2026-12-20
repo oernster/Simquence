@@ -12,7 +12,7 @@ python -m black --check .
 python -m flake8 .
 ```
 
-`pytest` alone is the gated run: `pyproject.toml` adds the coverage measurement and the floor, so the suite cannot run without the gate. A full run takes about half a minute (714 tests in about 33 seconds on Windows).
+`pytest` alone is the gated run: `pyproject.toml` adds the coverage measurement and the floor, so the suite cannot run without the gate. A full run takes half a minute or less (717 tests in 20 to 33 seconds on Windows).
 
 **black and flake8 are not part of the suite** and there is no CI, so a lint regression passes `pytest` untouched. Run all three and read each exit code. A default-rules `ruff check` reports a backlog; ruff has not been adopted, so its findings are a reading rather than a regression ([TECH_DEBT.md](TECH_DEBT.md) says why).
 
@@ -40,7 +40,7 @@ Lines marked `# pragma: no cover` are also excluded: 48 outside `tests/`, most i
 
 ## Where the tests live
 
-All 94 files sit flat in `tests/` (92 test modules plus `conftest.py` and `scroller_harness.py`):
+All 95 files sit flat in `tests/` (93 test modules plus `conftest.py` and `scroller_harness.py`):
 
 | Kind | What it tests | Against |
 |---|---|---|
@@ -63,6 +63,7 @@ A structural test checks the source tree rather than behaviour, so a rule holds 
 | `test_core_boundaries_and_packaging.py` | the pure core modules (`model`, `types`, `validate`) import only an exact allowlist and call no `open`, `__import__`, `exec` or `eval`; `io` stays the module that loads; the wheel contains only the headless core |
 | `test_codebase_size_limits.py` | the 400 line cap, the danger band below it and no stale entry in the build-script exemption |
 | `test_version_single_source.py` | the core and the interface report the number in `VERSION`; the site stamping behaves. It does not scan other files for a stray version |
+| `test_build_interpreter.py` | no script at the repository root starts a command with a bare `python`, which PATH can resolve to an interpreter without the toolchain; Nuitka runs in the interpreter running the build |
 | `test_ui_focus_ring_selectors.py` | no stylesheet in the application or the installer puts a focus, hover or disabled border on a text view, an item view, a container class or `*` |
 | `test_ui_panes_are_not_stops.py` | on every window and dialog of the application and the installer: no pane is a stop, a reading pane is one only by Tab and only while it overflows, a click never focuses one and no dialog opens on one |
 

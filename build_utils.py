@@ -179,6 +179,17 @@ def require_windows() -> None:
         raise SystemExit("This build script targets Windows.")
 
 
+def nuitka_invocation() -> list[str]:
+    """Nuitka as a module of the interpreter running this build.
+
+    That is the interpreter `require_nuitka` checked. A bare `python` is looked
+    up on PATH instead, which from a venv build can be a system Python with no
+    Nuitka at all: the check then passed and the compile failed at once.
+    """
+
+    return [sys.executable, "-m", "nuitka"]
+
+
 def require_nuitka() -> None:
     """Stop where Nuitka is missing or older than the build is written against."""
 
