@@ -484,6 +484,21 @@ script. A test checks they agree.
 - **Gains:** the number cannot disagree with itself.
 - **Costs:** the static site has to be stamped after every change.
 
+### A short site that leaves the teaching to the application
+
+The website is a home page, a page on why the tool exists, a download page and
+a release history. The pages that repeated what ships inside the application
+(the Guide, How to Read, the feature list) redirect to the home page. Page
+loads on the site are counted with GoatCounter; the application itself counts
+nothing.
+
+- **Rather than:** a site that kept its own copy of the in-app guidance; a
+  site that knows nothing about who reads it.
+- **Gains:** the guidance has one home, so the two cannot drift apart; which
+  pages are read is known.
+- **Costs:** someone deciding whether to install has less to read first; a
+  visit to the site is counted by a third party.
+
 ### The site's stylesheet is versioned by its content
 
 The stamper links each stylesheet and script on the site with a hash of its

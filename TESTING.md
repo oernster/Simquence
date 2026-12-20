@@ -12,7 +12,7 @@ python -m black --check .
 python -m flake8 .
 ```
 
-`pytest` alone is the gated run: `pyproject.toml` adds the coverage measurement and the floor, so the suite cannot run without the gate. A full run takes under half a minute (714 tests in about 18 seconds on Windows).
+`pytest` alone is the gated run: `pyproject.toml` adds the coverage measurement and the floor, so the suite cannot run without the gate. A full run takes about half a minute (714 tests in about 33 seconds on Windows).
 
 **black and flake8 are not part of the suite** and there is no CI, so a lint regression passes `pytest` untouched. Run all three and read each exit code. A default-rules `ruff check` reports a backlog; ruff has not been adopted, so its findings are a reading rather than a regression ([TECH_DEBT.md](TECH_DEBT.md) says why).
 
